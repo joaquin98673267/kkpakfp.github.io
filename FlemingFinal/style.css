@@ -1,0 +1,52 @@
+style.css
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.seccion {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.juego img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.juego {
+    margin-top: 10px;
+}
+
+.precio {
+    font-weight: bold;
+    color: green;
+}
+
+.clave {
+    font-style: italic;
+    color: #444;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+    margin-top: 40px;
+}
